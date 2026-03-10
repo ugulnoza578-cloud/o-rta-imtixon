@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.rasm {
+    width: 716px;
+    
+}
+.rasm1 {
+    width: 507px;
+}
+.rasm2 {
+    width: 938px;
+    text-align: right;
+}
